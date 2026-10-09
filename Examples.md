@@ -1,5 +1,9 @@
 # Examples for outputs
 ## repo-story
-- Photocraft-Story Article: [photocraft-story.pdf](https://github.com/user-attachments/files/33235608/photocraft-story.pdf)
-- Photocraft-Story Slider (long): [photocraft-slider-long.pdf](https://github.com/user-attachments/files/33236459/photocraft-slider-long.pdf)
-- Photocraft-Story Slider (short): [photocraft-slider-short.pdf](https://github.com/user-attachments/files/33236467/photocraft-slider-short.pdf)
+
+### Photocrat
+Repo: https://github.com/storytold/photocraft/
+
+- Photocraft-Story Article: [photocraft-article-en.pdf](https://github.com/user-attachments/files/33237089/photocraft-article-en.pdf)
+- Photocraft-Story Slider (long): [photocraft-slides-long-en.pdf](https://github.com/user-attachments/files/33237079/photocraft-slides-long-en.pdf)
+- Photocraft-Story Slider (short): [photocraft-slides-short-en.pdf](https://github.com/user-attachments/files/33237081/photocraft-slides-short-en.pdf)
