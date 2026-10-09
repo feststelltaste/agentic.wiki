@@ -1,7 +1,7 @@
 # Examples for outputs
 ## repo-story
 
-### Photocrat
+### PhotoCraft
 Repo: https://github.com/storytold/photocraft/
 
 - Photocraft-Story Article: [photocraft-article-en.pdf](https://github.com/user-attachments/files/33237089/photocraft-article-en.pdf)
